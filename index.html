@@ -153,6 +153,14 @@
       border-color: var(--accent);
     }
 
+    .card-media {
+      width: 100%;
+      border-radius: 6px;
+      margin-bottom: 1rem;
+      border: 1px solid var(--border);
+      display: block;
+    }
+
     .card-status {
       font-size: 0.75rem;
       text-transform: uppercase;
@@ -251,44 +259,53 @@
 </head>
 <body>
 
+  <!-- ================= TOP NAVIGATION BAR ================= -->
   <header>
     <div class="nav-container">
       <a href="#" class="logo">&lt;<span>Yousef Abushammala</span> /&gt;</a>
       <nav>
         <a href="#projects">Projects</a>
         <a href="#build-logs">Build Logs</a>
-        <a href="#leadership">Robotics &amp; Teaching</a>
+        <a href="#leadership">Leadership</a>
       </nav>
     </div>
   </header>
 
   <main>
+
+    <!-- ================= HERO / INTRO SECTION ================= -->
     <section class="hero">
       <div class="badge">Mechatronics &amp; Embedded Systems Builder</div>
       <h1>Designing &amp; Building Autonomous Hardware From Scratch</h1>
       <p>
-        High school engineering student focused on functional mechatronics, embedded C++/Python control systems, sensor fusion, and custom mechanical design. Certified in Autodesk Fusion 360.
+        Sophomore engineering pathway student at Harmony School of Ingenuity focused on functional mechatronics, embedded C++/Python firmware, sensor fusion, and custom mechanical systems. Certified in Autodesk Fusion 360.
       </p>
+
       <div class="skills-row">
         <span class="skill-tag">C++ / Embedded Firmware</span>
         <span class="skill-tag">Python</span>
         <span class="skill-tag">ESP32 &amp; Arduino</span>
         <span class="skill-tag">Autodesk Fusion 360 (Certified)</span>
         <span class="skill-tag">PID Control &amp; Kinematics</span>
-        <span class="skill-tag">VEX Robotics Mentor</span>
+        <span class="skill-tag">VEX Robotics Instructor</span>
       </div>
     </section>
 
+    <!-- ================= PROJECTS GRID SECTION ================= -->
     <section id="projects">
       <h2>Featured Hardware Builds</h2>
       <div class="project-grid">
 
+        <!-- ========== PROJECT CARD 1 ========== -->
         <article class="card">
           <div>
+            <!-- OPTIONAL PHOTO: Upload image to GitHub, remove "<!--" and "-->", and enter your filename -->
+            <!-- <img src="[IMAGE-FILENAME.jpg]" alt="Next-Gen Autonomous Mechatronic System" class="card-media" /> -->
+
             <div class="card-status">Flagship Build — In Progress</div>
             <h3>Next-Gen Autonomous Mechatronic System</h3>
             <p>
-              Currently engineering an upgraded multi-sensor autonomous system combining custom Fusion 360 mechanical assemblies, closed-loop feedback control, and real-time telemetry.
+              Currently engineering an advanced multi-sensor autonomous system integrating custom Fusion 360 mechanical assemblies, closed-loop feedback control, and real-time telemetry.
             </p>
             <div class="tech-list">
               <span>ESP32</span>
@@ -299,53 +316,66 @@
           </div>
           <div class="card-links">
             <a href="https://github.com" target="_blank" rel="noopener">GitHub Repo &rarr;</a>
+            <!-- OPTIONAL VIDEO LINK: Remove "<!--" and "-->" below to add a demo video link -->
+            <!-- <a href="[VIDEO-URL]" target="_blank" rel="noopener">Watch Demo &rarr;</a> -->
           </div>
         </article>
 
+        <!-- ========== PROJECT CARD 2 ========== -->
         <article class="card">
           <div>
+            <!-- <img src="[IMAGE-FILENAME.jpg]" alt="Autonomous Rolling Sphere Robot" class="card-media" /> -->
+
             <div class="card-status">Completed Build</div>
             <h3>Autonomous Rolling Sphere Robot</h3>
             <p>
-              Designed and built a self-contained spherical robot capable of independent omnidirectional rolling using internal mass-shifting and IMU stabilization.
+              Designed and built a self-contained spherical robot capable of independent omnidirectional locomotion using internal mass-shifting mechanics and IMU orientation stabilization.
             </p>
             <div class="tech-list">
               <span>ESP32 / Arduino</span>
               <span>C++</span>
               <span>IMU Sensor Fusion</span>
-              <span>3D Printed Frame</span>
+              <span>Custom Chassis</span>
             </div>
           </div>
           <div class="card-links">
             <a href="https://github.com" target="_blank" rel="noopener">GitHub Repo &rarr;</a>
+            <!-- <a href="[VIDEO-URL]" target="_blank" rel="noopener">Watch Demo &rarr;</a> -->
           </div>
         </article>
 
+        <!-- ========== PROJECT CARD 3 ========== -->
         <article class="card">
           <div>
-            <div class="card-status">Completed Build (x2)</div>
+            <!-- <img src="[IMAGE-FILENAME.jpg]" alt="Autonomous Self-Driving Rovers" class="card-media" /> -->
+
+            <div class="card-status">Completed Build (x2 Iterations)</div>
             <h3>Autonomous Self-Driving Rovers</h3>
             <p>
-              Constructed two iterations of autonomous ground vehicles from scratch featuring obstacle detection, steering kinematics, and real-time path correction.
+              Constructed two complete iterations of autonomous ground vehicles from scratch featuring real-time obstacle avoidance, steering kinematics, and closed-loop path correction.
             </p>
             <div class="tech-list">
               <span>Arduino / ESP32</span>
               <span>C++ / Python</span>
               <span>Motor Control</span>
-              <span>Ultrasonic / IR Sensors</span>
+              <span>Distance Sensors</span>
             </div>
           </div>
           <div class="card-links">
             <a href="https://github.com" target="_blank" rel="noopener">GitHub Repo &rarr;</a>
+            <!-- <a href="[VIDEO-URL]" target="_blank" rel="noopener">Watch Demo &rarr;</a> -->
           </div>
         </article>
 
+        <!-- ========== PROJECT CARD 4 ========== -->
         <article class="card">
           <div>
+            <!-- <img src="[IMAGE-FILENAME.jpg]" alt="Custom Quadcopter Drone" class="card-media" /> -->
+
             <div class="card-status">Completed Build</div>
             <h3>Custom Quadcopter Drone</h3>
             <p>
-              Built a custom quadcopter airframe and tuned multi-axis flight stabilization loops from the ground up using embedded microcontrollers and inertial sensors.
+              Built a custom quadcopter airframe and tuned multi-axis flight stabilization loops from the ground up using embedded microcontrollers, brushless motors, and inertial sensors.
             </p>
             <div class="tech-list">
               <span>C++</span>
@@ -356,42 +386,52 @@
           </div>
           <div class="card-links">
             <a href="https://github.com" target="_blank" rel="noopener">GitHub Repo &rarr;</a>
+            <!-- <a href="[VIDEO-URL]" target="_blank" rel="noopener">Watch Demo &rarr;</a> -->
           </div>
         </article>
 
       </div>
     </section>
 
+    <!-- ================= ENGINEERING BUILD LOGS SECTION ================= -->
     <section id="build-logs">
       <h2>Engineering Build Logs &amp; Iterations</h2>
+
       <div class="log-entry">
         <div class="log-date">Log #02 — System Architecture</div>
         <h3>Transitioning from Prototype Breadboards to Integrated Subsystems</h3>
         <p>
-          Documenting wiring reliability improvements, power distribution isolation between logic and high-current actuators, and sensor noise filtering.
+          Upgrading wiring reliability, isolating logic power rails from high-current motor noise, and implementing cleaner modular firmware architectures in C++ and Python.
         </p>
       </div>
+
       <div class="log-entry">
         <div class="log-date">Log #01 — Kinematics &amp; Control</div>
-        <h3>Lessons Learned from Spherical Drive vs. Ackermann Steering</h3>
+        <h3>Lessons Learned from Spherical Drive vs. Wheeled Steering</h3>
         <p>
-          Comparing rotational inertia challenges in the autonomous rolling globe against traction and turning-radius constraints in two self-driving car builds.
+          Comparing rotational inertia and center-of-mass challenges in the autonomous rolling globe against traction and turning-radius constraints across two self-driving car builds.
         </p>
       </div>
+
     </section>
 
+    <!-- ================= LEADERSHIP / ROBOTICS SECTION ================= -->
     <section id="leadership">
       <h2>Robotics Mentorship &amp; Leadership</h2>
+
       <div class="log-entry">
         <div class="log-date">Harmony School of Ingenuity — VEX Robotics</div>
         <h3>Teaching Robotics &amp; Engineering Fundamentals</h3>
         <p>
-          Trained teammates in core robotics principles including drivetrain mechanics, gear ratios, sensor integration, and introductory autonomous programming.
+          Trained teammates in foundational robotics engineering including drivetrain mechanics, gear ratios, sensor integration, and introductory autonomous programming.
         </p>
       </div>
+
     </section>
+
   </main>
 
+  <!-- ================= FOOTER ================= -->
   <footer>
     <p>
       Built from scratch with HTML &amp; CSS &bull; Hosted on GitHub Pages &bull;
